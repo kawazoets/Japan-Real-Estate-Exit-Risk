@@ -1,7 +1,7 @@
 # Preliminary extraction QA (NOT audited financials)
 
-Machine-extracted observations: **87**.
-Rows passing basic arithmetic/completeness screening: **66**.
+Machine-extracted observations: **88**.
+Rows passing basic arithmetic/completeness screening: **67**.
 Rows rejected for longitudinal comparison: **21**.
 
 A row passing screening is **not** independently verified and does **not** prove Tokyo condominium exit congestion.

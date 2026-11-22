@@ -5,7 +5,7 @@
 Core question: Are resale operators unable to liquidate condominium inventory at expected prices, despite rising Tokyo real-estate valuations?
 
 - Preliminary company indicator rows (2024-2026): **28**
-- Companies with >=2 annual inventory-day readings: **11**
+- Companies with >=2 annual inventory-day readings: **12**
 - Tokyo-market observations (monthly): **13**
 
 This is a DATA COVERAGE gate, not proof of exit congestion. Observations may still be machine-extracted and company-wide rather than Tokyo condominium-specific.
@@ -24,6 +24,7 @@ This is a DATA COVERAGE gate, not proof of exit congestion. Observations may sti
 - 2975: 2024, 2025
 - 2982: 2024, 2025
 - 2991: 2025, 2026
+- 3245: 2024, 2025
 - 3248: 2024, 2025
 - 3277: 2024, 2025
 - 3299: 2024, 2025
