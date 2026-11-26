@@ -301,3 +301,4 @@ ticker,company,doc_id,edinet_code,submit_datetime,period_start,period_end,doc_ty
 2991,ランドネット,S100ZAV4,E35614,2026-10-30 11:22,,,130,訂正有価証券報告書－第27期(2025/08/01－2026/07/31),1,1,https://api.edinet-fsa.go.jp/api/v2/documents.json?date=2026-10-30&type=2,2026-11-20T08:39:16.570844+00:00
 8844,コスモスイニシア,S100ZFUI,E03938,2026-11-12 13:57,2026-04-01,2027-03-31,160,半期報告書－第58期(2026/04/01－2027/03/31),1,1,https://api.edinet-fsa.go.jp/api/v2/documents.json?date=2026-11-12&type=2,2026-11-16T10:51:03.042566+00:00
 8860,フジ住宅,S100ZFJY,E03953,2026-11-13 09:34,2026-04-01,2027-03-31,160,半期報告書－第54期(2026/04/01－2027/03/31),1,1,https://api.edinet-fsa.go.jp/api/v2/documents.json?date=2026-11-13&type=2,2026-11-16T10:51:06.704238+00:00
+3297,東武住販,S100ZJOI,E30598,2026-11-26 12:08,,,130,訂正有価証券報告書－第43期(2025/06/01－2026/05/31),1,1,https://api.edinet-fsa.go.jp/api/v2/documents.json?date=2026-11-26&type=2,2026-11-26T09:26:56.809901+00:00
