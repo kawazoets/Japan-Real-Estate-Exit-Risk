@@ -6,7 +6,7 @@ Core question: Are resale operators unable to liquidate condominium inventory at
 
 - Preliminary company indicator rows (2024-2026): **28**
 - Companies with >=2 annual inventory-day readings: **12**
-- Tokyo-market observations (monthly): **13**
+- Tokyo-market observations (monthly): **14**
 
 This is a DATA COVERAGE gate, not proof of exit congestion. Observations may still be machine-extracted and company-wide rather than Tokyo condominium-specific.
 
