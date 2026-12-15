@@ -2,7 +2,7 @@
 
 Verified annual observations: **0**
 
-Machine-extracted, unreviewed observations: **88**
+Machine-extracted, unreviewed observations: **89**
 
 No verified accounting observations yet. The workflow does **not** infer financial deterioration from missing data.
 
