@@ -1,8 +1,8 @@
 {
-  "next_date": "2026-12-19",
-  "last_batch_start": "2026-12-18",
+  "next_date": "2026-12-20",
+  "last_batch_start": "2026-12-19",
   "last_batch_days": 1,
-  "priority_next_date": "2026-12-19",
-  "priority_last_batch_start": "2026-12-18",
+  "priority_next_date": "2026-12-20",
+  "priority_last_batch_start": "2026-12-19",
   "priority_last_batch_days": 1
 }
